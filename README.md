@@ -8,13 +8,7 @@
 
 A full-stack real-time chat application powered by AI, built with Python, Flask, WebSockets, and the Groq API (LLaMA 3.1). Multiple users can chat together in real time while an AI assistant responds to every message instantly.
 
----
 
-## Live Demo
-
-https://your-app-name.onrender.com
-
----
 
 ## Features
 
